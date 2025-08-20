@@ -1,0 +1,33 @@
+ubuntu@ip-172-31-46-233:~/app$ sudo journalctl -u myapp.service
+Aug 19 11:25:28 ip-172-31-46-233 systemd[1]: Started myapp.service - QR Code App.
+Aug 19 11:25:28 ip-172-31-46-233 qr-code-app[16578]: error: Script not found "start"
+Aug 19 11:25:28 ip-172-31-46-233 systemd[1]: myapp.service: Main process exited, code=exited, status=1/FAILURE
+Aug 19 11:25:28 ip-172-31-46-233 systemd[1]: myapp.service: Failed with result 'exit-code'.
+Aug 19 11:25:28 ip-172-31-46-233 systemd[1]: myapp.service: Scheduled restart job, restart counter is at 1.
+Aug 19 11:25:28 ip-172-31-46-233 systemd[1]: Started myapp.service - QR Code App.
+Aug 19 11:25:29 ip-172-31-46-233 qr-code-app[16580]: error: Script not found "start"
+Aug 19 11:25:29 ip-172-31-46-233 systemd[1]: myapp.service: Main process exited, code=exited, status=1/FAILURE
+Aug 19 11:25:29 ip-172-31-46-233 systemd[1]: myapp.service: Failed with result 'exit-code'.
+Aug 19 11:25:29 ip-172-31-46-233 systemd[1]: myapp.service: Scheduled restart job, restart counter is at 2.
+Aug 19 11:25:29 ip-172-31-46-233 systemd[1]: Started myapp.service - QR Code App.
+Aug 19 11:25:29 ip-172-31-46-233 qr-code-app[16582]: error: Script not found "start"
+Aug 19 11:25:29 ip-172-31-46-233 systemd[1]: myapp.service: Main process exited, code=exited, status=1/FAILURE
+Aug 19 11:25:29 ip-172-31-46-233 systemd[1]: myapp.service: Failed with result 'exit-code'.
+Aug 19 11:25:29 ip-172-31-46-233 systemd[1]: myapp.service: Scheduled restart job, restart counter is at 3.
+Aug 19 11:25:29 ip-172-31-46-233 systemd[1]: Started myapp.service - QR Code App.
+Aug 19 11:25:29 ip-172-31-46-233 qr-code-app[16584]: error: Script not found "start"
+Aug 19 11:25:29 ip-172-31-46-233 systemd[1]: myapp.service: Main process exited, code=exited, status=1/FAILURE
+Aug 19 11:25:29 ip-172-31-46-233 systemd[1]: myapp.service: Failed with result 'exit-code'.
+Aug 19 11:25:29 ip-172-31-46-233 systemd[1]: myapp.service: Scheduled restart job, restart counter is at 4.
+Aug 19 11:25:29 ip-172-31-46-233 systemd[1]: Started myapp.service - QR Code App.
+Aug 19 11:25:29 ip-172-31-46-233 qr-code-app[16586]: error: Script not found "start"
+Aug 19 11:25:29 ip-172-31-46-233 systemd[1]: myapp.service: Main process exited, code=exited, status=1/FAILURE
+Aug 19 11:25:29 ip-172-31-46-233 systemd[1]: myapp.service: Failed with result 'exit-code'.
+Aug 19 11:25:29 ip-172-31-46-233 systemd[1]: myapp.service: Scheduled restart job, restart counter is at 5.
+Aug 19 11:25:29 ip-172-31-46-233 systemd[1]: myapp.service: Start request repeated too quickly.
+Aug 19 11:25:29 ip-172-31-46-233 systemd[1]: myapp.service: Failed with result 'exit-code'.
+Aug 19 11:25:29 ip-172-31-46-233 systemd[1]: Failed to start myapp.service - QR Code App.
+Aug 19 11:40:17 ip-172-31-46-233 systemd[1]: Started myapp.service - QR Code App.
+Aug 19 11:40:17 ip-172-31-46-233 systemd[1]: myapp.service: Main process exited, code=exited, status=203/EXEC
+Aug 19 11:40:17 ip-172-31-46-233 systemd[1]: myapp.service: Failed with result 'exit-code'.
+Aug 19 11:40:17 ip-172-31-46-233 systemd[1]: myapp.service: Scheduled restart job, restart counter is at 1.
